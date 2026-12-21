@@ -1,7 +1,5 @@
 # Hi there, I'm Ridha 👋
 
-## 🚀 Portfolio
-
 [![Portfolio](https://img.shields.io/badge/Visit-My%20Portfolio-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ridhakurfi.github.io/ridhaportfolio/)
 
 ### 💻 Aspiring Full-Stack Developer
