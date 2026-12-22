@@ -5,7 +5,7 @@
 ### 💻 Aspiring Full-Stack Developer
 
 - 🌱 Currently learning JavaScript, React, Node.js & PostgreSQL
-- 🔨 Building projects to sharpen my coding abilities
+- 🔨 Building projects to sharpen my coding skills
 - 🎯 Goal: Become a reliable developer
 - 📍 Indonesia
 
